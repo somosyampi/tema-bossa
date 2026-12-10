@@ -1,0 +1,168 @@
+{
+  "name": "Carrossel de campanhas",
+  "icon": "image",
+  "pages": [
+    "home",
+    "listing",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "slides",
+      "type": "list",
+      "label": "Campanhas",
+      "group": "Conteúdo",
+      "max": 4,
+      "help": "O estilo do carrossel fica nas configurações do tema, em Banner principal.",
+      "fields": [
+        {
+          "id": "banner",
+          "type": "banners",
+          "label": "Imagem",
+          "max": 1,
+          "help": "Um banner da loja, com a versão para celular se ele tiver. Sem banner, o tema desenha um fundo com as cores dele."
+        },
+        {
+          "id": "eyebrow",
+          "type": "text",
+          "label": "Chamada"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        },
+        {
+          "id": "sticker",
+          "type": "text",
+          "label": "Adesivo",
+          "help": "Um selo redondo sobre a imagem, como \"Nova coleção\". Vazio, sem selo."
+        },
+        {
+          "id": "cta_label",
+          "type": "text",
+          "label": "Botão principal"
+        },
+        {
+          "id": "cta_link",
+          "type": "url",
+          "label": "Link do botão principal",
+          "help": "Vazio, leva à primeira categoria da loja."
+        },
+        {
+          "id": "cta2_label",
+          "type": "text",
+          "label": "Segundo botão"
+        },
+        {
+          "id": "cta2_link",
+          "type": "url",
+          "label": "Link do segundo botão",
+          "help": "Vazio, leva à primeira promoção ativa da loja; sem promoção, o botão some."
+        }
+      ],
+      "default": [
+        {
+          "eyebrow": "Nova coleção",
+          "title": "Cor, leveza e atitude para a sua semana",
+          "text": "Vestidos, conjuntos e jeans em modelagens que valorizam você, do básico ao look de festa.",
+          "sticker": "Acabou de chegar",
+          "cta_label": "Ver as novidades",
+          "cta2_label": "Ver ofertas"
+        },
+        {
+          "eyebrow": "Looks prontos",
+          "title": "Monte o look completo em poucos cliques",
+          "text": "Peças que combinam entre si, para o trabalho, o fim de semana e a noite.",
+          "sticker": "Combina com tudo",
+          "cta_label": "Montar meu look"
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Alta"
+        }
+      ],
+      "default": "l"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do texto",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "id": "full_width",
+      "type": "boolean",
+      "label": "Até a borda da tela",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a imagem (%)",
+      "group": "Layout",
+      "help": "No estilo de foto inteira, para o texto ficar legível.",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 30
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "help": "Do lado do texto, no estilo de foto em arco, e do cartão, no estilo de cartão.",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        }
+      ],
+      "default": "surface"
+    }
+  ]
+}

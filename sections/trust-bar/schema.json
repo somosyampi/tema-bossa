@@ -1,0 +1,276 @@
+{
+  "name": "Barra de confiança",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Itens",
+      "max": 6,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Favorito / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Oferta relâmpago",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Em alta",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "bag",
+              "label": "Sacola / Compra",
+              "image": "/icons/bag.svg"
+            },
+            {
+              "value": "hanger",
+              "label": "Moda / Peça",
+              "image": "/icons/hanger.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas / Tamanho",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "users",
+              "label": "Clientes",
+              "image": "/icons/users.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Fotos",
+              "image": "/icons/camera.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Frete para todo o Brasil"
+        },
+        {
+          "icon": "return",
+          "text": "Troca fácil"
+        },
+        {
+          "icon": "pix",
+          "text": "Pague com Pix"
+        },
+        {
+          "icon": "lock",
+          "text": "Compra segura"
+        }
+      ]
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Distribuição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "center",
+          "label": "No centro"
+        },
+        {
+          "value": "spread",
+          "label": "Espalhados"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "lines",
+      "type": "boolean",
+      "label": "Linhas em cima e embaixo",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo própria",
+      "group": "Estilo",
+      "help": "Vazia, vale o esquema de cores da seção."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto própria",
+      "group": "Estilo"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "name": "Ranking dos mais vendidos",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "manual": "A ordem do ranking é a da coleção que você escolher, e não a das vendas da loja. Monte a coleção com os mais vendidos de verdade: ranking falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Chamada",
+      "group": "Conteúdo",
+      "default": "As queridinhas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Top 10 da semana"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "group": "Conteúdo",
+      "products": 10,
+      "help": "Os produtos entram na ordem da coleção, numerados de 1 a 10."
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "default": "Ver o ranking completo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Produtos em",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        },
+        {
+          "value": "grid",
+          "label": "Grade"
+        }
+      ],
+      "default": "rail"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    }
+  ]
+}

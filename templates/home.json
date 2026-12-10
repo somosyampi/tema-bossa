@@ -1,0 +1,40 @@
+{
+  "sections": [
+    {
+      "id": "campanhas",
+      "type": "campaigns"
+    },
+    {
+      "id": "faixa",
+      "type": "ticker"
+    },
+    {
+      "id": "abas",
+      "type": "tabbed-shelf"
+    },
+    {
+      "id": "ranking",
+      "type": "ranking"
+    },
+    {
+      "id": "look",
+      "type": "shop-look"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "instagram",
+      "type": "social-grid"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    }
+  ]
+}

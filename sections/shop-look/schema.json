@@ -1,0 +1,188 @@
+{
+  "name": "Compre o look",
+  "icon": "shirt",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Foto do look",
+      "group": "Conteúdo",
+      "max": 1,
+      "help": "Um banner da loja com o look inteiro. Os pontos ficam sobre a foto do computador; no celular vale a mesma posição."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Chamada",
+      "group": "Conteúdo",
+      "default": "Compre o look"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Look completo, sem pensar duas vezes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Toque nos pontos da foto para ver cada peça."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção do look",
+      "group": "Pontos",
+      "products": 6,
+      "help": "Opcional. Os pontos sem produto escolhido usam os produtos desta coleção, na ordem dela."
+    },
+    {
+      "id": "spots",
+      "type": "list",
+      "label": "Pontos na foto",
+      "group": "Pontos",
+      "max": 6,
+      "help": "A posição de cada ponto: x vai da esquerda (0) à direita (100), e y de cima (0) a baixo (100). O produto vem do ponto ou, sem ele, da coleção do look.",
+      "fields": [
+        {
+          "id": "product",
+          "type": "product",
+          "label": "Produto"
+        },
+        {
+          "id": "x",
+          "type": "number",
+          "label": "Posição na horizontal (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        },
+        {
+          "id": "y",
+          "type": "number",
+          "label": "Posição na vertical (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 50
+        }
+      ],
+      "default": [
+        {
+          "x": 42,
+          "y": 40
+        },
+        {
+          "x": 70,
+          "y": 18
+        },
+        {
+          "x": 50,
+          "y": 82
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Ver a peça"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Foto à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "original",
+          "label": "Original"
+        }
+      ],
+      "default": "portrait"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    }
+  ]
+}

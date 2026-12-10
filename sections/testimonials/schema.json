@@ -1,0 +1,224 @@
+{
+  "name": "Depoimentos com foto",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Depoimentos"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Quem compra, volta"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "reviews",
+      "type": "reviews",
+      "label": "Avaliações da loja",
+      "group": "Conteúdo",
+      "max": 12
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Depoimentos escritos",
+      "group": "Conteúdo",
+      "max": 12,
+      "help": "Para mostrar depoimentos que chegaram por outros canais.",
+      "fields": [
+        {
+          "id": "photo",
+          "type": "image",
+          "label": "Foto",
+          "help": "Use fotos com a autorização de quem aparece."
+        },
+        {
+          "id": "quote",
+          "type": "textarea",
+          "label": "Depoimento"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "detail",
+          "type": "text",
+          "label": "Cidade ou peça que comprou",
+          "help": "Cidade, produto comprado ou o que quiser."
+        },
+        {
+          "id": "rating",
+          "type": "select",
+          "label": "Nota",
+          "options": [
+            {
+              "value": 5,
+              "label": "5 estrelas"
+            },
+            {
+              "value": 4,
+              "label": "4 estrelas"
+            },
+            {
+              "value": 3,
+              "label": "3 estrelas"
+            },
+            {
+              "value": 0,
+              "label": "Sem nota"
+            }
+          ],
+          "default": 5
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Cartões"
+        },
+        {
+          "value": "bubbles",
+          "label": "Balões de conversa"
+        }
+      ],
+      "default": "cards"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "grid",
+      "display": "buttons"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Depoimentos por linha no computador",
+      "group": "Layout",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "id": "stars",
+      "type": "boolean",
+      "label": "Estrelas da nota",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

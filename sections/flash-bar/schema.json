@@ -1,0 +1,118 @@
+{
+  "name": "Oferta relâmpago",
+  "icon": "clock",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "page",
+    "landing"
+  ],
+  "limit": 1,
+  "manual": "O prazo da contagem é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Oferta relâmpago"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Preço especial por tempo limitado."
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Fim da oferta",
+      "group": "Contagem regressiva",
+      "help": "Sem data, a faixa aparece sem a contagem."
+    },
+    {
+      "id": "countdown_label",
+      "type": "text",
+      "label": "Texto antes da contagem",
+      "group": "Contagem regressiva",
+      "default": "Termina em"
+    },
+    {
+      "id": "ended",
+      "type": "select",
+      "label": "Depois do fim",
+      "group": "Contagem regressiva",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "hide",
+          "label": "A contagem some"
+        },
+        {
+          "value": "text",
+          "label": "Mostra um aviso"
+        }
+      ],
+      "default": "hide"
+    },
+    {
+      "id": "ended_text",
+      "type": "text",
+      "label": "Aviso",
+      "group": "Contagem regressiva",
+      "default": "Oferta encerrada",
+      "visible_if": {
+        "ended": "text"
+      }
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão",
+      "group": "Botão",
+      "default": "Aproveitar"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "help": "Vazio, leva ao bloco de compra na página do produto e na landing page, e à primeira promoção da loja nas outras páginas."
+    },
+    {
+      "id": "sticky",
+      "type": "boolean",
+      "label": "Fixa no topo ao rolar",
+      "group": "Layout",
+      "default": true,
+      "help": "Em páginas com o cabeçalho fixo, a faixa rola junto com a página."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "sun",
+          "label": "Selo de oferta"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "accent"
+    }
+  ]
+}

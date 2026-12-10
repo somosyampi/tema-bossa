@@ -1,0 +1,95 @@
+{
+  "name": "Bossa",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Moda feminina com energia de lançamento: cores vibrantes, selos de oferta, stories de categorias, vitrine com abas, ranking e compre o look. Produto com fotos em mosaico, guia de medidas e compra sempre à mão, e landing pages com oferta relâmpago e prova social.",
+    "highlights": [
+      "Para moda feminina de giro rápido, com cara de lançamento e de oferta",
+      "Stories de categorias, carrossel de campanhas e vitrine com abas",
+      "Top 10 com números grandes e compre o look com pontos na foto",
+      "Produto com fotos em mosaico, guia de medidas e compra fixa ao rolar",
+      "Preço no Pix, parcelas, economia e últimas unidades com dados da loja",
+      "Landing pages com oferta relâmpago, números, clientes e medidas",
+      "Três estilos prontos: Coral, Noite e Verão",
+      "Cabeçalho, card, produto, carrinho e rodapé em três estilos cada"
+    ],
+    "segments": [
+      "moda"
+    ],
+    "features": [
+      "mega-menu",
+      "contagem-regressiva",
+      "compre-o-look",
+      "guia-de-tamanhos",
+      "vitrine-com-abas",
+      "ranking",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "changes": [
+      "Primeira versão do Bossa, tema de moda feminina com stories de categorias, vitrine com abas, ranking e compre o look.",
+      "Produto com fotos em mosaico, guia de medidas e compra fixa; landing pages com oferta relâmpago, números, galeria de clientes e tabela de medidas."
+    ],
+    "demo": "https://tema-bossa.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com os stories de categorias e o carrossel de campanhas com a foto em arco"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com a busca larga, os stories e o banner em arco"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com as fotos em mosaico e a compra fixa com Pix, economia e guia de medidas"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com o carrossel de fotos em tela cheia e o contador de fotos"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com subcategorias em pílulas, filtros e adesivo de desconto no card"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com filtros e ordenação lado a lado"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a faixa de oferta de lançamento e a compra com preço no Pix"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a faixa de oferta compacta e a compra logo abaixo"
+      }
+    ]
+  }
+}

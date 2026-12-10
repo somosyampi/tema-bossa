@@ -1,0 +1,180 @@
+{
+  "sections": [
+    {
+      "id": "relampago",
+      "type": "flash-bar",
+      "settings": {
+        "title": "Oferta de lançamento",
+        "text": "Garanta a sua antes que acabe o seu tamanho.",
+        "cta_label": "Quero a minha"
+      }
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer",
+      "settings": {
+        "button": "Comprar agora"
+      }
+    },
+    {
+      "id": "faixa",
+      "type": "ticker",
+      "settings": {
+        "scheme": "accent",
+        "items": [
+          {
+            "text": "Frete para todo o Brasil"
+          },
+          {
+            "text": "Troca fácil"
+          },
+          {
+            "text": "Compra segura"
+          },
+          {
+            "text": "Parcele no cartão"
+          },
+          {
+            "text": "Pague com Pix"
+          }
+        ]
+      }
+    },
+    {
+      "id": "numeros",
+      "type": "proof-numbers",
+      "settings": {
+        "title": "Escolha certa, sem arrependimento"
+      }
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees",
+      "settings": {
+        "title": "Compre sem medo",
+        "items": [
+          {
+            "icon": "truck",
+            "title": "Entrega para todo o Brasil",
+            "text": "Você acompanha o pedido do pagamento até a sua porta."
+          },
+          {
+            "icon": "return",
+            "title": "Troca fácil",
+            "text": "Não serviu? A gente resolve a troca sem burocracia."
+          },
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Seus dados protegidos do começo ao fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "story",
+      "type": "kit-story",
+      "settings": {
+        "title": "Pensada para o seu dia a dia",
+        "text": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Uma peça que vai do trabalho ao happy hour sem esforço: confortável, fácil de combinar e com o caimento que valoriza você."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Escolha o seu tamanho com a tabela de medidas logo abaixo e receba em casa."
+              }
+            ]
+          }
+        ],
+        "button": "Escolher o meu tamanho"
+      }
+    },
+    {
+      "id": "medidas",
+      "type": "size-table"
+    },
+    {
+      "id": "galeria",
+      "type": "customer-gallery"
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Quem comprou, aprovou"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "items": [
+          {
+            "question": "Como escolho o meu tamanho?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Use a tabela de medidas desta página: meça busto, cintura e quadril e compare. Entre dois tamanhos, prefira o maior."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Qual é o prazo de entrega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo e o frete aparecem no checkout, assim que você informa o CEP."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "E se não servir?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Você pode pedir a troca ou a devolução. Veja as regras na nossa política de trocas."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Quais são as formas de pagamento?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Cartão de crédito, Pix e boleto. No cartão, você vê as parcelas antes de finalizar."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barra",
+      "type": "sticky-buy"
+    }
+  ]
+}

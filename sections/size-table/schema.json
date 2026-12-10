@@ -1,0 +1,187 @@
+{
+  "name": "Tabela de medidas",
+  "icon": "table",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Chamada",
+      "group": "Conteúdo",
+      "default": "Guia de medidas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Encontre o seu tamanho"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Como medir",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "list",
+          "items": [
+            [
+              {
+                "text": "Busto: ",
+                "bold": true
+              },
+              {
+                "text": "passe a fita na parte mais cheia do busto."
+              }
+            ],
+            [
+              {
+                "text": "Cintura: ",
+                "bold": true
+              },
+              {
+                "text": "na parte mais fina do tronco, acima do umbigo."
+              }
+            ],
+            [
+              {
+                "text": "Quadril: ",
+                "bold": true
+              },
+              {
+                "text": "na parte mais larga, com os pés juntos."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "columns",
+      "type": "text",
+      "label": "Colunas",
+      "group": "Tabela",
+      "default": "Tamanho; Numeração; Busto; Cintura; Quadril",
+      "help": "Os nomes das colunas, separados por ponto e vírgula."
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Tabela",
+      "max": 20,
+      "help": "Os valores de cada linha, na ordem das colunas e separados por ponto e vírgula. Confira com as medidas das suas peças.",
+      "fields": [
+        {
+          "id": "cells",
+          "type": "text",
+          "label": "Valores",
+          "placeholder": "M; 40–42; 88–94; 70–76; 96–102"
+        }
+      ],
+      "default": [
+        {
+          "cells": "PP; 34; 80–84; 62–66; 88–92"
+        },
+        {
+          "cells": "P; 36–38; 84–88; 66–70; 92–96"
+        },
+        {
+          "cells": "M; 40–42; 88–94; 70–76; 96–102"
+        },
+        {
+          "cells": "G; 44–46; 94–100; 76–82; 102–108"
+        },
+        {
+          "cells": "GG; 48; 100–106; 82–88; 108–114"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Nota",
+      "group": "Tabela",
+      "default": "Medidas do corpo, em centímetros. Entre dois tamanhos, escolha o maior."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "split",
+          "label": "Texto ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Texto em cima"
+        }
+      ],
+      "default": "split"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    }
+  ]
+}

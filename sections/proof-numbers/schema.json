@@ -1,0 +1,129 @@
+{
+  "name": "Números de prova social",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "page",
+    "landing"
+  ],
+  "manual": "Os números que você escreve são seus, e não dados da loja. Use números verdadeiros e que você possa comprovar: informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Chamada",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Por que tanta gente escolhe a gente"
+    },
+    {
+      "id": "auto",
+      "type": "boolean",
+      "label": "Números da loja",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "As parcelas sem juros e o desconto no Pix da loja e, na página do produto e na landing page, a nota e o número de avaliações dele."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Seus números",
+      "group": "Conteúdo",
+      "max": 4,
+      "fields": [
+        {
+          "id": "number",
+          "type": "text",
+          "label": "Número",
+          "placeholder": "+20 mil"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto",
+          "placeholder": "clientes atendidas"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "row",
+          "label": "Em linha"
+        },
+        {
+          "value": "stickers",
+          "label": "Adesivos"
+        }
+      ],
+      "default": "row"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "wine"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    }
+  ]
+}

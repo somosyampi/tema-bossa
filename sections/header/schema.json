@@ -1,0 +1,79 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "divider",
+      "type": "boolean",
+      "label": "Linha abaixo do cabeçalho",
+      "group": "Layout",
+      "default": true,
+      "help": "O estilo do cabeçalho e do menu fica nas configurações do tema, para os estilos prontos o trocarem."
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true,
+      "help": "As promoções ativas da loja entram no menu com destaque."
+    },
+    {
+      "id": "menu_cards",
+      "type": "banners",
+      "label": "Imagens do mega menu",
+      "group": "Menu",
+      "max": 2,
+      "help": "Até duas imagens ao lado das subcategorias, com o nome e o link de cada banner. Sem elas, vale a capa da categoria."
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento na gaveta",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Busque vestidos, conjuntos, jeans..."
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao abrir a busca",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que as clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Vestido midi\nConjunto de linho",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Em alta"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "look",
+      "type": "complete-look"
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "galeria",
+      "type": "customer-gallery"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    },
+    {
+      "id": "barra",
+      "type": "sticky-buy"
+    }
+  ]
+}

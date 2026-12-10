@@ -1,0 +1,51 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "cart",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Quero o meu"
+    },
+    {
+      "id": "show_image",
+      "type": "boolean",
+      "label": "Foto do produto",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_price",
+      "type": "boolean",
+      "label": "Preço",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "position",
+      "type": "select",
+      "label": "Posição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Embaixo"
+        },
+        {
+          "value": "top",
+          "label": "Em cima"
+        }
+      ],
+      "default": "bottom",
+      "help": "A barra aparece depois que o bloco de compra sai da tela. No celular, quem faz esse papel é o botão de compra fixo."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Compre junto",
+  "icon": "shirts-plus",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compre junto e economize"
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        },
+        {
+          "value": "plain",
+          "label": "Simples"
+        }
+      ],
+      "default": "boxed",
+      "help": "Em destaque: num bloco com a cor de superfície. Simples: sobre o fundo da página, entre linhas finas."
+    }
+  ]
+}

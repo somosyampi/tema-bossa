@@ -1,0 +1,102 @@
+{
+  "name": "Complete o look",
+  "icon": "shirts-plus",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Chamada",
+      "group": "Conteúdo",
+      "default": "Combina com"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Complete o look"
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Produtos",
+      "group": "Conteúdo",
+      "max": 6,
+      "help": "As peças que você sugere junto com esta, como acessórios e básicos que combinam com tudo."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Ou uma coleção",
+      "group": "Conteúdo",
+      "products": 6,
+      "help": "Sem produtos escolhidos acima, entram os da coleção, como \"Acessórios que combinam\"."
+    },
+    {
+      "id": "show_current",
+      "type": "boolean",
+      "label": "Mostrar este produto no começo",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    }
+  ]
+}

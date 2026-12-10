@@ -1,0 +1,109 @@
+{
+  "name": "Stories de categorias",
+  "icon": "circle",
+  "pages": [
+    "home",
+    "listing",
+    "page"
+  ],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Fica escondido na tela e é lido por quem usa leitor de tela.",
+      "default": "Categorias"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Stories",
+      "group": "Conteúdo",
+      "max": 16,
+      "help": "Sem nada aqui, entram as categorias da loja e as subcategorias delas.",
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "Vazia, vale a capa da categoria."
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome no story",
+          "help": "Vazio, vale o nome da categoria."
+        }
+      ]
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções primeiro",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "As promoções ativas da loja abrem a linha, com o anel em destaque."
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "group": "Layout",
+      "default": true,
+      "help": "Vale quando a seção está no cabeçalho."
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        }
+      ],
+      "default": "bg"
+    }
+  ]
+}

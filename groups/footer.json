@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {
+      "id": "novidades",
+      "type": "newsletter"
+    },
+    {
+      "id": "footer",
+      "type": "footer"
+    }
+  ]
+}

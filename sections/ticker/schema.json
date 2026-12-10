@@ -1,0 +1,128 @@
+{
+  "name": "Faixa de mensagens",
+  "icon": "megaphone",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Mensagens",
+      "group": "Conteúdo",
+      "max": 8,
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "text": "Lançamentos toda semana"
+        },
+        {
+          "text": "Parcele suas compras"
+        },
+        {
+          "text": "Troca fácil"
+        },
+        {
+          "text": "Compre pelo Pix"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "type": "select",
+      "label": "Movimento",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "slow",
+          "label": "Lento"
+        },
+        {
+          "value": "fast",
+          "label": "Rápido"
+        },
+        {
+          "value": "none",
+          "label": "Parado"
+        }
+      ],
+      "default": "slow",
+      "help": "Quem pede menos movimento no aparelho vê a faixa parada."
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do texto",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "s"
+    },
+    {
+      "id": "tilt",
+      "type": "boolean",
+      "label": "Inclinada",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Esquema de cores",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "wine",
+          "label": "Apoio"
+        },
+        {
+          "value": "sun",
+          "label": "Selo de oferta"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        }
+      ],
+      "default": "wine"
+    }
+  ]
+}

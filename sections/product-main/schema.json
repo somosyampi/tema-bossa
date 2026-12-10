@@ -1,0 +1,618 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "image_fit",
+      "type": "select",
+      "label": "Ajuste da foto",
+      "group": "Fotos",
+      "options": [
+        {
+          "value": "contain",
+          "label": "Inteira"
+        },
+        {
+          "value": "cover",
+          "label": "Preenchendo"
+        }
+      ],
+      "default": "contain",
+      "display": "buttons"
+    },
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_saving",
+      "type": "boolean",
+      "label": "Economia em destaque",
+      "group": "Informações",
+      "default": true,
+      "help": "Abaixo do preço promocional, quanto a cliente economiza."
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "group": "Compra",
+      "placeholder": "Adicionar à sacola",
+      "default": "Adicionar à sacola"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de últimas unidades",
+      "group": "Compra",
+      "help": "Com até quantas unidades em estoque o tamanho escolhido avisa que está acabando; 0 desliga o aviso. O número vem do estoque da loja.",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias junto do botão",
+      "group": "Compra",
+      "max": 4,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Favorito / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Oferta relâmpago",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Em alta",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "bag",
+              "label": "Sacola / Compra",
+              "image": "/icons/bag.svg"
+            },
+            {
+              "value": "hanger",
+              "label": "Moda / Peça",
+              "image": "/icons/hanger.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas / Tamanho",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "users",
+              "label": "Clientes",
+              "image": "/icons/users.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Fotos",
+              "image": "/icons/camera.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Frete para todo o Brasil"
+        },
+        {
+          "icon": "return",
+          "text": "Troca fácil e sem burocracia"
+        },
+        {
+          "icon": "lock",
+          "text": "Compra 100% segura"
+        }
+      ]
+    },
+    {
+      "id": "size_guide",
+      "type": "boolean",
+      "label": "Guia de medidas",
+      "group": "Guia de medidas",
+      "default": true,
+      "help": "Um link junto da escolha do tamanho, que abre a tabela. Aparece nos produtos que têm uma variação de tamanho ou numeração."
+    },
+    {
+      "id": "size_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Guia de medidas",
+      "default": "Guia de medidas",
+      "visible_if": {
+        "size_guide": true
+      }
+    },
+    {
+      "id": "size_title",
+      "type": "text",
+      "label": "Título da tabela",
+      "group": "Guia de medidas",
+      "default": "Encontre o seu tamanho",
+      "visible_if": {
+        "size_guide": true
+      }
+    },
+    {
+      "id": "size_columns",
+      "type": "text",
+      "label": "Colunas",
+      "group": "Guia de medidas",
+      "default": "Tamanho; Numeração; Busto; Cintura; Quadril",
+      "help": "Os nomes das colunas, separados por ponto e vírgula.",
+      "visible_if": {
+        "size_guide": true
+      }
+    },
+    {
+      "id": "size_rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Guia de medidas",
+      "max": 20,
+      "help": "Os valores de cada linha, na ordem das colunas e separados por ponto e vírgula. Confira com as medidas das suas peças.",
+      "fields": [
+        {
+          "id": "cells",
+          "type": "text",
+          "label": "Valores",
+          "placeholder": "M; 40–42; 88–94; 70–76; 96–102"
+        }
+      ],
+      "default": [
+        {
+          "cells": "PP; 34; 80–84; 62–66; 88–92"
+        },
+        {
+          "cells": "P; 36–38; 84–88; 66–70; 92–96"
+        },
+        {
+          "cells": "M; 40–42; 88–94; 70–76; 96–102"
+        },
+        {
+          "cells": "G; 44–46; 94–100; 76–82; 102–108"
+        },
+        {
+          "cells": "GG; 48; 100–106; 82–88; 108–114"
+        }
+      ],
+      "visible_if": {
+        "size_guide": true
+      }
+    },
+    {
+      "id": "size_note",
+      "type": "text",
+      "label": "Nota",
+      "group": "Guia de medidas",
+      "default": "Medidas do corpo, em centímetros. Entre dois tamanhos, escolha o maior.",
+      "visible_if": {
+        "size_guide": true
+      }
+    },
+    {
+      "id": "show_cashback",
+      "type": "boolean",
+      "label": "Cashback",
+      "group": "Destaques",
+      "default": true,
+      "help": "As faixas de cashback vêm das configurações da loja. O valor sai do preço da variação escolhida."
+    },
+    {
+      "id": "cashback_format",
+      "type": "select",
+      "label": "Formato do cashback",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automático"
+        },
+        {
+          "value": "percent",
+          "label": "Percentual"
+        },
+        {
+          "value": "value",
+          "label": "Reais"
+        }
+      ],
+      "default": "auto",
+      "help": "Automático mostra o valor em reais quando ele chega ao limite abaixo, e o percentual quando não chega."
+    },
+    {
+      "id": "cashback_threshold",
+      "type": "number",
+      "label": "Limite do automático (R$)",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_format": "auto"
+      },
+      "min": 0,
+      "max": 500,
+      "step": 0.5,
+      "default": 5
+    },
+    {
+      "id": "cashback_text",
+      "type": "text",
+      "label": "Texto do cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "default": "Ganhe {cashback} de cashback",
+      "help": "{cashback} vira o cashback no formato escolhido; {percentual}, o percentual; {valor}, o valor em reais."
+    },
+    {
+      "id": "cashback_from",
+      "type": "boolean",
+      "label": "Avisar a partir de que valor vale o cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "default": false,
+      "help": "Nos produtos que custam menos que o mínimo da primeira faixa."
+    },
+    {
+      "id": "cashback_from_text",
+      "type": "text",
+      "label": "Texto do aviso",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_from": true
+      },
+      "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}",
+      "help": "{percentual} vira o percentual; {minimo}, o valor mínimo da compra."
+    },
+    {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Desconto progressivo",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os descontos por quantidade cadastrados no produto."
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título do desconto progressivo",
+      "group": "Destaques",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "default": "Leve mais, pague menos"
+    },
+    {
+      "id": "tiers_style",
+      "type": "select",
+      "label": "Estilo do desconto progressivo",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "options": [
+        {
+          "value": "list",
+          "label": "Lista"
+        },
+        {
+          "value": "cards",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "list",
+      "help": "Vale também para o desconto pelo valor da compra."
+    },
+    {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "group": "Destaques",
+      "default": true,
+      "help": "As faixas de desconto pelo valor da compra que valem para este produto, cadastradas nos descontos da loja."
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Desconto pelo valor da compra"
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Em produtos participantes",
+      "help": "Vazia, a nota some: deixe vazia quando o desconto vale para a loja toda."
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os kits do catálogo que levam este produto."
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "visible_if": {
+        "show_kits": true
+      },
+      "default": "Leve o look"
+    },
+    {
+      "id": "kits_style",
+      "type": "select",
+      "label": "Estilo dos kits",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_kits": true
+      },
+      "options": [
+        {
+          "value": "list",
+          "label": "Simples"
+        },
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        }
+      ],
+      "default": "list",
+      "help": "Simples: com borda fina e o botão vazado. Em destaque: num bloco com a cor de superfície e o botão cheio."
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "info_layout",
+      "type": "select",
+      "label": "Descrição e detalhes",
+      "group": "Conteúdo",
+      "default": "standard",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "minimal",
+          "label": "Sanfonas mínimas"
+        },
+        {
+          "value": "standard",
+          "label": "Acordeão ou abas"
+        }
+      ],
+      "help": "Sanfonas mínimas: todas fechadas, só com o título. Acordeão ou abas: como na configuração do tema, com a descrição aberta se ligada."
+    },
+    {
+      "id": "description_open",
+      "type": "boolean",
+      "label": "Descrição aberta",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_specifications",
+      "type": "boolean",
+      "label": "Detalhes",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e trocas",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "shipping_title",
+      "type": "text",
+      "label": "Título de entrega e trocas",
+      "group": "Conteúdo",
+      "default": "Entrega e trocas"
+    },
+    {
+      "id": "shipping_text",
+      "type": "richtext",
+      "label": "Texto de entrega e trocas",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

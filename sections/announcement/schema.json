@@ -1,0 +1,79 @@
+{
+  "name": "Barra de oferta",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "manual": "O prazo da contagem regressiva é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "help": "Vazio, mostra as condições de pagamento da loja: o desconto no Pix e as parcelas sem juros.",
+      "placeholder": "Frete grátis nas compras acima de R$ 199"
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "placeholder": "Aproveitar"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "countdown",
+      "type": "boolean",
+      "label": "Contagem regressiva",
+      "group": "Contagem regressiva",
+      "default": false,
+      "help": "Mostra quanto falta para a oferta acabar, numa data que você escolhe."
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Fim da oferta",
+      "group": "Contagem regressiva",
+      "visible_if": {
+        "countdown": true
+      }
+    },
+    {
+      "id": "countdown_label",
+      "type": "text",
+      "label": "Texto antes da contagem",
+      "group": "Contagem regressiva",
+      "default": "Termina em",
+      "visible_if": {
+        "countdown": true
+      }
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Estilo",
+      "help": "Vazia, vale a cor da barra de oferta do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Estilo"
+    }
+  ]
+}
