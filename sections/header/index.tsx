@@ -119,7 +119,7 @@ export default function Header({ settings, store, model }: Props) {
               <li key={category.id} data-mega={category.children?.data.length ? '' : undefined}>
                 <Link href={`/categoria/${category.slug}`}>
                   {category.name}
-                  {category.children?.data.length ? <Icon name="chevron-down" className="icon nav-caret" /> : null}
+                  {category.children?.data.length ? <Icon name="chevron-down" /> : null}
                 </Link>
                 <Mega category={category} cards={cards} store={store} images={images} index={index} />
               </li>

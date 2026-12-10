@@ -44,7 +44,9 @@ arquivo, como trabalhar no tema.
    contexto (`--bg`, `--fg`, `--fg-2`, `--line`, `--tint`, `--pop`, `--pop-ink`, `--btn`, `--buy`, `--photo`), que
    o esquema de cores (`data-scheme`: fundo, superfície, destaque, apoio, selo de oferta ou contraste) de cada seção
    troca. `--pop` é o detalhe de cor (pontos, ícones, números) e `--pop-ink`, o texto pequeno em destaque, com
-   contraste AA. Cor fixa no CSS, só no que fica sobre foto.
+   contraste AA. `--panel` é o fundo dos painéis dentro da seção (balão de depoimento, tabela de medidas): a
+   superfície no esquema "fundo" e, nos outros, o próprio fundo, pelo `var(--panel, var(--bg))`. Cor fixa no CSS,
+   só no que fica sobre foto.
 6. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.
