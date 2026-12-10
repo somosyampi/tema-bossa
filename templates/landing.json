@@ -99,7 +99,10 @@
     },
     {
       "id": "medidas",
-      "type": "size-table"
+      "type": "size-table",
+      "settings": {
+        "scheme": "bg"
+      }
     },
     {
       "id": "galeria",

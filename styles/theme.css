@@ -1890,6 +1890,20 @@ body:not(:has(.stories)):has(main > yampi-section:first-of-type > .campaigns[dat
   padding: 28px var(--gutter) 12px;
 }
 
+@media (max-width: 699.98px) {
+  .campaigns[data-style='arch']:not([data-count='1']) .campaign-text {
+    padding-bottom: 52px;
+  }
+
+  .campaigns[data-style='card']:not([data-count='1']) .campaign {
+    padding-bottom: 40px;
+  }
+}
+
+.campaigns[data-style='poster']:not([data-count='1']) .campaign-text {
+  padding-bottom: calc(clamp(28px, 5vw, 72px) + 28px);
+}
+
 @media (min-width: 700px) {
   .campaigns[data-style='arch'] .campaign {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
@@ -2028,10 +2042,14 @@ body:not(:has(.stories)) .campaigns[data-style='poster'][data-wide] .campaign-st
     aspect-ratio: auto;
   }
 
+  .campaigns[data-style='card'] .campaign-text h2 {
+    font-size: calc(var(--h1) * 0.78);
+  }
+
   .campaigns[data-style='card'] .campaign-text {
     align-self: end;
     justify-self: start;
-    width: min(560px, 46%);
+    width: min(600px, 48%);
     margin: 0 0 clamp(28px, 4vw, 56px) clamp(28px, 4vw, 56px);
     padding: clamp(28px, 3.2vw, 48px);
     rotate: -1.5deg;
@@ -3790,6 +3808,25 @@ a.social-tile:hover img {
 .size-table {
   display: grid;
   gap: 12px;
+  min-width: 0;
+}
+
+.size-scroll {
+  overflow-x: auto;
+  border-radius: var(--r);
+  scrollbar-width: thin;
+}
+
+@media (max-width: 599.98px) {
+  .size-table table {
+    min-width: 460px;
+    font-size: 13px;
+  }
+
+  .size-table thead th {
+    padding-inline: 6px;
+    letter-spacing: 0.02em;
+  }
 }
 
 .size-table table {
@@ -3931,6 +3968,24 @@ body:not(:has(.site-header[data-sticky])) .flash[data-sticky] {
 .gallery-wall {
   columns: 2 160px;
   column-gap: var(--gap);
+}
+
+@media (max-width: 599.98px) {
+  .gallery-wall {
+    display: grid;
+    grid-auto-columns: 78%;
+    grid-auto-flow: column;
+    gap: var(--gap);
+    columns: auto;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .gallery-wall > li {
+    margin: 0;
+    scroll-snap-align: start;
+  }
 }
 
 @media (min-width: 900px) {
@@ -4154,7 +4209,8 @@ body:not(:has(.site-header[data-sticky])) .flash[data-sticky] {
 }
 
 .tabs-shelf > label {
-  padding: 10px 20px;
+  padding: 9px 16px;
+  font-size: 14px;
   border: 1.5px solid var(--line);
   border-radius: 999px;
   font-weight: 700;
@@ -4163,6 +4219,13 @@ body:not(:has(.site-header[data-sticky])) .flash[data-sticky] {
     background-color 0.2s,
     border-color 0.2s,
     color 0.2s;
+}
+
+@media (min-width: 700px) {
+  .tabs-shelf > label {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
 }
 
 .tabs-shelf > label:hover {
@@ -5516,6 +5579,16 @@ a[aria-current] .swatch {
 @media (max-width: 899.98px) {
   .photos {
     margin-bottom: 22px;
+  }
+
+  .product-page > .crumbs {
+    display: none;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .photos > li {
+    aspect-ratio: 4 / 5;
   }
 }
 
@@ -7800,6 +7873,11 @@ main[data-lp] > yampi-section {
   display: block;
 }
 
+main[data-lp] > yampi-section > .block {
+  margin-block: 0;
+  padding-block: calc(var(--section) * var(--k) * 0.8);
+}
+
 .landing-offer {
   scroll-margin-top: 80px;
 }
@@ -8174,11 +8252,10 @@ main[data-lp] > yampi-section {
 }
 
 main[data-lp='bands'] > yampi-section:nth-of-type(even):not([data-type='flash-bar'], [data-type='ticker'], [data-type='sticky-buy']) {
-  background: var(--c-surface);
-}
+  --bg: var(--c-surface);
+  --tint: var(--c-bg);
 
-main[data-lp='bands'] > yampi-section:nth-of-type(even) :is(.lp-guarantees[data-style='cards'] .landing-guarantee, .landing-faq-item, .lp-reviews .review, .reviews-summary) {
-  background: var(--c-bg);
+  background: var(--bg);
 }
 
 main[data-lp='cards'] {

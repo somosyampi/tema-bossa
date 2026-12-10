@@ -156,24 +156,26 @@ export function SizeTable({ columns, rows, note }: { columns: string; rows: Sett
 
   return (
     <div className="size-table">
-      <table>
-        <thead>
-          <tr>
-            {head.map((cell) => (
-              <th key={cell} scope="col">
-                {cell}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {body.map((row, index) => (
-            <tr key={index}>
-              {head.map((_, column) => (column ? <td key={column}>{row[column] || '–'}</td> : <th key={column} scope="row">{row[0]}</th>))}
+      <div className="size-scroll">
+        <table>
+          <thead>
+            <tr>
+              {head.map((cell) => (
+                <th key={cell} scope="col">
+                  {cell}
+                </th>
+              ))}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {body.map((row, index) => (
+              <tr key={index}>
+                {head.map((_, column) => (column ? <td key={column}>{row[column] || '–'}</td> : <th key={column} scope="row">{row[0]}</th>))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       {note && <p className="note">{note}</p>}
     </div>
   )

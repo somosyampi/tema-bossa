@@ -70,7 +70,7 @@
           "label": "Contraste"
         }
       ],
-      "default": "surface"
+      "default": "bg"
     },
     {
       "id": "padding",
