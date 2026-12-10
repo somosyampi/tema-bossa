@@ -1,6 +1,6 @@
 {
   "name": "Bossa",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "model": 2,
   "hosts": {
     "frame": [
@@ -53,7 +53,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
+      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
     ],
     "demo": "https://tema-bossa.yampi-store.com",
     "images": [
