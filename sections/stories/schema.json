@@ -1,6 +1,6 @@
 {
   "name": "Stories de categorias",
-  "icon": "circle",
+  "icon": "grid-2-plus",
   "pages": [
     "home",
     "listing",
