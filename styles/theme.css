@@ -156,7 +156,7 @@ h3 {
   font-family: var(--heading);
   font-weight: var(--heading-weight, 800);
   font-synthesis-weight: none;
-  line-height: 1.04;
+  line-height: 1.22;
   letter-spacing: calc(var(--heading-tracking, -2) * 0.01em);
   text-transform: var(--heading-case, none);
   text-wrap: balance;
@@ -1791,7 +1791,7 @@ body:not(:has(.stories)):has(main > yampi-section:first-of-type > .campaigns[dat
 
 .campaign-sticker span {
   max-width: 72%;
-  font: 900 clamp(13px, 1.25vw, 17px) / 1.02 var(--heading);
+  font: 900 clamp(13px, 1.25vw, 17px) / 1.22 var(--heading);
   letter-spacing: -0.01em;
   text-align: center;
   text-transform: uppercase;
@@ -3544,7 +3544,7 @@ body:not(:has(.site-header[data-sticky])) .flash[data-sticky] {
 }
 
 .flash-title strong {
-  font: 900 15px / 1.1 var(--heading);
+  font: 900 15px / 1.2 var(--heading);
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -5421,7 +5421,6 @@ button.gallery-main:enabled {
 
 .product-info h1 {
   font-size: calc(clamp(1.75rem, 1.3rem + 1.5vw, 2.6rem) * var(--hs));
-  line-height: 1.06;
 }
 
 .product-rating {
@@ -6879,7 +6878,7 @@ button.gallery-main:enabled {
 
 .footer-logo {
   position: relative;
-  font: 900 28px / 1.05 var(--heading);
+  font: 900 28px / 1.22 var(--heading);
   letter-spacing: -0.03em;
 }
 
@@ -6965,8 +6964,8 @@ button.gallery-main:enabled {
 }
 
 .footer-wordmark {
-  margin-top: clamp(36px, 5vw, 64px);
-  overflow: hidden;
+  margin: clamp(36px, 5vw, 64px) 0 0.18em;
+  overflow-x: clip;
   padding-inline: var(--gutter);
   color: var(--pop);
   font: 900 min(18vw, calc(150vw / var(--chars, 12))) / 0.82 var(--heading);

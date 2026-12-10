@@ -57,7 +57,8 @@ arquivo, como trabalhar no tema.
 9. **Fonte nova** entra em `woff2`, só latin e latin-ext, em `public/fonts/`, com o `@font-face`, a fonte de
    reserva com as métricas ajustadas em `styles/fonts.css` e a opção em `font_heading` e `font_body`. O
    `src/index.tsx` pré-carrega a fonte do texto. Antes de escolher uma fonte de títulos, confira o circunflexo e
-   o til ("você ê ã ç ÇÃO").
+   o til ("você ê ã ç ÇÃO"). Os títulos têm entrelinha de 1,22: com menos, em maiúsculas, a cedilha de uma linha
+   encosta no til da linha de baixo ("PROMOÇÃO / DE VERÃO").
 10. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
     confere o formato.
 11. **Um CSS só,** sem framework: a plataforma o embute em toda página, e cada regra pesa em todas elas. O que se
