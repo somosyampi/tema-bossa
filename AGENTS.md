@@ -120,9 +120,8 @@ desenha.
   são ilhas registradas no `src/client.tsx`. A contagem também serve à barra de oferta e à oferta relâmpago, que escondem
   a contagem quando o prazo acaba.
 - Valem na landing page as seções do tema que só leem os próprios campos ou o produto da página: `banners`,
-  `carousel`, `customer-gallery`, `faq`, `flash-bar`, `image-text`, `logos`, `multicolumn`, `perks`,
-  `proof-numbers`, `rich-text`, `size-table`, `social-grid`, `sticky-buy`, `testimonials`, `ticker`, `trust-bar`
-  e `video`.
+  `customer-gallery`, `faq`, `flash-bar`, `image-text`, `logos`, `perks`, `proof-numbers`, `rich-text`,
+  `size-table`, `social-grid`, `sticky-buy`, `testimonials`, `ticker`, `trust-bar` e `video`.
 - O CSS das classes `landing-*` e `lp-*` fica no fim do `styles/theme.css`, com os tokens do tema.
 
 ## Busca e filtros
