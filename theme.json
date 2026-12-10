@@ -1,6 +1,6 @@
 {
   "name": "Bossa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -53,8 +53,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Primeira versão do Bossa, tema de moda feminina com stories de categorias, vitrine com abas, ranking e compre o look.",
-      "Produto com fotos em mosaico, guia de medidas e compra fixa; landing pages com oferta relâmpago, números, galeria de clientes e tabela de medidas."
+      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
     ],
     "demo": "https://tema-bossa.yampi-store.com",
     "images": [

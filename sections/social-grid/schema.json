@@ -1,6 +1,6 @@
 {
   "name": "Grade de fotos",
-  "icon": "grid",
+  "icon": "image",
   "pages": [
     "home",
     "product",
