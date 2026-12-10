@@ -43,7 +43,7 @@ export function Rich({ value }: { value: string | RichValue | null }) {
   return typeof value === 'string' ? <Prose html={value} /> : <RichText value={value} />
 }
 
-export const ownColors = (settings: Settings) => ({ '--bg': settings.background ?? undefined, '--fg': settings.color ?? undefined }) as CSSProperties
+const ownColors = (settings: Settings) => ({ '--bg': settings.background ?? undefined, '--fg': settings.color ?? undefined }) as CSSProperties
 
 export function Block({ settings, name, children, label }: { settings: Settings; name: string; children: ReactNode; label?: string }) {
   return (

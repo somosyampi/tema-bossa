@@ -60,7 +60,9 @@ arquivo, como trabalhar no tema.
    o til ("você ê ã ç ÇÃO").
 10. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
     confere o formato.
-11. **Um CSS só,** sem framework: a plataforma o embute em toda página, e cada regra pesa em todas elas.
+11. **Um CSS só,** sem framework: a plataforma o embute em toda página, e cada regra pesa em todas elas. O que se
+    repete tem uma regra só: a pílula com contorno, o adesivo em estrela, o círculo de destaque, a base dos
+    painéis e a caixa das fotos; o tamanho do ícone vem de `--icon`.
 12. **Número do lojista não se passa por dado da loja.** Seção com número, prazo ou ranking que o lojista escreve
     leva `manual` no schema (Código de Defesa do Consumidor, art. 37) e não mostra nada disso por padrão. Sempre
     que existir, use o dado real: estoque, nota, parcelas, desconto no Pix, cashback, faixas de desconto.
@@ -115,9 +117,8 @@ desenha.
   são ilhas registradas no `src/client.tsx`. A contagem também serve à barra de oferta e à oferta relâmpago, que escondem
   a contagem quando o prazo acaba.
 - Valem na landing page as seções do tema que só leem os próprios campos ou o produto da página: `banners`,
-  `carousel`, `customer-gallery`, `faq`, `flash-bar`, `image-text`, `logos`, `multicolumn`, `perks`,
-  `proof-numbers`, `rich-text`, `size-table`, `social-grid`, `sticky-buy`, `testimonials`, `ticker`, `trust-bar`
-  e `video`.
+  `customer-gallery`, `faq`, `flash-bar`, `image-text`, `perks`, `proof-numbers`, `rich-text`, `size-table`,
+  `social-grid`, `sticky-buy`, `testimonials`, `ticker` e `video`.
 - O CSS das classes `landing-*` e `lp-*` fica no fim do `styles/theme.css`, com os tokens do tema.
 
 ## Busca e filtros
