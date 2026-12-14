@@ -1,4 +1,4 @@
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
 import type { CSSProperties } from 'react'
 import { Icon, route, storeTerms, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'

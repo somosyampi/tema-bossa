@@ -1,4 +1,4 @@
-import { LandingOffer } from '@yampi/store-components/landing-offer'
+import { LandingOffer } from '@useyampi/store-components/landing-offer'
 import { Icon, Saving, type Props } from '../../src/shared'
 import { LABELS, PHOTO_SIZES, THUMB } from '../product-main'
 

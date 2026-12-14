@@ -47,7 +47,7 @@ $ yampi theme push -m "Troca o título da campanha"
 - `src/`, `styles/` e `public/`: o código que as seções dividem, o CSS, as fontes, os ícones e as
   miniaturas do editor.
 
-O build é o do núcleo, [`@yampi/storefront-core`](https://github.com/somosyampi/storefront-core):
+O build é o do núcleo, [`@useyampi/storefront-core`](https://github.com/somosyampi/storefront-core):
 `npm install` e `npm run build`. Os componentes de compra vêm do
 [store-components](https://github.com/somosyampi/store-components). O [AGENTS.md](AGENTS.md) diz como
 trabalhar no tema.

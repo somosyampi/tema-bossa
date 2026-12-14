@@ -1,4 +1,4 @@
-import type { Model, Store } from '@yampi/storefront-core/model'
+import type { Model, Store } from '@useyampi/storefront-core/model'
 import { Block, Hint, Intro, storeTerms, type Props, type Settings } from '../../src/shared'
 
 type Proof = { number: string; label: string }

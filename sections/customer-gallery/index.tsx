@@ -1,4 +1,4 @@
-import { Rating } from '@yampi/store-components/rating'
+import { Rating } from '@useyampi/store-components/rating'
 import { Block, Hint, Initial, Intro, type Props, type Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 

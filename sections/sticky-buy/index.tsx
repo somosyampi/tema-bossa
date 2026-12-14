@@ -1,4 +1,4 @@
-import { Price } from '@yampi/store-components/price'
+import { Price } from '@useyampi/store-components/price'
 import { payment, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

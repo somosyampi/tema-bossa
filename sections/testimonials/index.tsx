@@ -1,5 +1,5 @@
-import { Rating } from '@yampi/store-components/rating'
-import type { ImageValue, ReviewValue } from '@yampi/storefront-core/model'
+import { Rating } from '@useyampi/store-components/rating'
+import type { ImageValue, ReviewValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { Block, Initial, Intro, type Props, type Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
