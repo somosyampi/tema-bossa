@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import type { CSSProperties } from 'react'
 import { Art, Icon, isFirst, Postcard, route, type Props, type Settings } from '../../src/shared'
 import Link from '../../src/shims/link'

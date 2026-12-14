@@ -1,5 +1,5 @@
-import { Payments } from '@yampi/store-components/payments'
-import { whatsappUrl } from '@yampi/store-components/topbar'
+import { Payments } from '@useyampi/store-components/payments'
+import { whatsappUrl } from '@useyampi/store-components/topbar'
 import type { CSSProperties } from 'react'
 import { Icon, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
